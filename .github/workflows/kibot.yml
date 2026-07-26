@@ -34,6 +34,15 @@ jobs:
       with:
         fetch-depth: '0'
         submodules: recursive
+        
+    - name: Initialize and debug git submodules
+      shell: bash
+      run: |
+        echo "Submodule status (before):"
+        git submodule status --recursive || true
+        git submodule sync --recursive
+        echo "Running verbose update:"
+        GIT_TRACE=1 GIT_CURL_VERBOSE=1 git submodule update --init --recursive
 
     - name: Get next version
       id: version
