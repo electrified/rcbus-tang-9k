@@ -703,16 +703,40 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Farnell_URI",
           "name": "Farnell_URI",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "MPN",
+          "name": "MPN",
           "show": true
         },
         {
           "group_by": false,
-          "label": "MPN",
-          "name": "MPN",
+          "label": "Akizuki",
+          "name": "Akizuki",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Digikey_URI",
+          "name": "Digikey_URI",
+          "show": true
         }
       ],
       "filter_string": "",
