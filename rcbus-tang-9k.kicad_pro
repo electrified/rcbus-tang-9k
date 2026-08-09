@@ -79,8 +79,16 @@
       ],
       "drc_exclusions": [
         [
+          "clearance|104650000|159550000|40fd3133-1457-4791-ba95-cf6104ef82da|961c3dab-ad46-47cf-ab9c-a1ab7018e87e",
+          ""
+        ],
+        [
+          "clearance|109500000|159550000|f00e1962-8f40-4065-9c1b-769f4974c4a3|7d75b262-c881-4c82-b1fb-fe92f5730a52",
+          ""
+        ],
+        [
           "courtyards_overlap|134255000|121205000|d156c89a-5e8e-4b86-9f0e-7b3de2b91a36|d7a106d8-c31e-48ce-8846-bd15a45e099b",
-          "Cap intentionally under FPGA"
+          ""
         ]
       ],
       "meta": {
@@ -805,7 +813,7 @@
         "uuid": "9a2d648d-863a-4b7b-80f9-d537185c212b"
       }
     ],
-    "used_designators": "H2,#FLG1,J1-3,R1-3,JP1-2,C1-4,D1,#PWR1,#PWR4,#PWR9-20",
+    "used_designators": "U2,H2,#FLG1,J1-3,R1-5,JP1-2,C1-4,D1,#PWR1,#PWR4,#PWR9-20",
     "variants": []
   },
   "sheets": [
