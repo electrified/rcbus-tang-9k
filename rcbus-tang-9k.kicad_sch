@@ -5,7 +5,7 @@
 	(uuid "9a2d648d-863a-4b7b-80f9-d537185c212b")
 	(paper "A4")
 	(title_block
-		(title "RCBUS template")
+		(title "RCBUS Tang Nano 9K")
 		(date "${DATE}")
 		(rev "${VERSION}")
 		(comment 2 "${GIT_HASH}")
